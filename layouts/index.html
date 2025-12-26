@@ -1,0 +1,6 @@
+{{ define "main" -}}
+    <!-- Layout Posts -->
+    {{ if eq .Site.Params.homeLayout "posts" }}
+        {{ partial "pages/home-posts.html" . }}
+    {{ end }}
+{{- end }}
